@@ -1,0 +1,27 @@
+{
+  "name": "dsh-key-rotator",
+  "version": "0.1.0",
+  "description": "DSH plugin — Tavily + Firecrawl API key rotation gateway on one port, for modsearch",
+  "type": "module",
+  "main": "src/index.mjs",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test:standalone": "node scripts/standalone-test.mjs",
+    "lint:check": "node --check src/index.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "plugin",
+    "tavily",
+    "firecrawl",
+    "key-rotation",
+    "modsearch",
+    "cordis"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
